@@ -22,11 +22,13 @@ The revamped launcher lets you jump straight into four curated ecosystems (**Sav
 
 ![Critter World — Scenario Launcher Dashboard](docs/images/menu-dashboard.png)
 
-### Dual-Theme Simulation Studio
+### Dual-Theme 2D & Interactive 3D Simulation Studio
 
-The simulation studio replaces scene-graph hex nodes with a hardware-accelerated JavaFX `Canvas` renderer supporting smooth drag-to-pan, zoom-to-cursor, live population sparklines, species breakdown filtering, energy-ring overlays, and a real-time **Hex & Critter Inspector** showing memory registers, last executed rule, and full pretty-printed AST source. Both **Obsidian Lab (Dark)** and **Warm Parchment (Light)** themes are supported live.
+The simulation studio replaces scene-graph hex nodes with a hardware-accelerated JavaFX `Canvas` renderer supporting both **2D** and **interactive 3D topographic** views (drag to orbit 360° and tilt, Shift+drag / right-drag / `WASD` to pan, `Q`/`E` to rotate, scroll to zoom), with elevated rock plateaus, stepped foothills, live population sparklines, species breakdown filtering, energy-ring overlays, and a real-time **Hex & Critter Inspector** showing memory registers, last executed rule, and full pretty-printed AST source. Both **Obsidian Lab (Dark)** and **Warm Parchment (Light)** themes are supported live.
 
-![Critter World — Warm Parchment Light Theme in Predator Arena](docs/images/simulation-light.png)
+![Critter World — Interactive 3D Topographic View in Dark Theme](docs/images/simulation-3d-dark.png)
+
+![Critter World — Interactive 3D Topographic View in Warm Parchment Light Theme](docs/images/simulation-light.png)
 
 ---
 
@@ -39,7 +41,7 @@ The simulation studio replaces scene-graph hex nodes with a hardware-accelerated
 | **Evolution Engine** | 6 structural AST mutation operators (`Insert`, `Remove`, `Replace`, `Swap`, `Duplicate`, `Transform`) with guaranteed grammar preservation |
 | **Graph Search** | Dijkstra's shortest-path food search (`ping` / `smell`) over `(col, row, heading)` hex states backed by a custom adjustable-priority `BinaryHeap<E, P>` |
 | **Simulation Architecture** | Contract-driven `ReadOnlyWorld` / `ReadOnlyCritter` boundaries decoupling UI rendering from simulation state, synchronized tick loop, immutable frame snapshots |
-| **Graphical Interface** | JavaFX 21 `Canvas` renderer, procedural articulated vector critters, deterministic species palette, live telemetry, keyboard shortcuts (`Space`, `→`, `F`), PNG export |
+| **Graphical Interface** | JavaFX 21 `Canvas` renderer (2D & rotatable 3D topographic views), procedural articulated vector critters, deterministic species palette, live telemetry, keyboard shortcuts (`Space`, `→`, `F`, `WASD`, `Q`/`E`), PNG export |
 
 ---
 
