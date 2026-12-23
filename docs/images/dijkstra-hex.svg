@@ -102,5 +102,5 @@
   <text x="550" y="192" class="sub">• insert(item, priority)       — O(log N)</text>
   <text x="550" y="210" class="sub">• increasePriority(item, p)   — O(log N) in-place sift</text>
   <text x="550" y="228" class="sub">• poll()                      — O(log N) min extraction</text>
-  <text x="550" y="246" class="sub">• Benchmarked up to 524,288 elements in BinaryHeapTest2</text>
+  <text x="550" y="246" class="sub">• Benchmarked up to 524,288 elements</text>
 </svg>
