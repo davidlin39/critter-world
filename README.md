@@ -30,6 +30,12 @@ The simulation studio replaces scene-graph hex nodes with a hardware-accelerated
 
 ![Critter World — Interactive 3D Topographic View in Warm Parchment Light Theme](docs/images/simulation-light.png)
 
+### Example Simulation: Forager
+
+A forager navigates the hexagonal world, searches for food, and manages its energy autonomously using its rule-based program.
+
+![Forager simulation](docs/images/forager-critter.gif)
+
 ---
 
 ## Highlights & Tech Stack
