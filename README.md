@@ -2,8 +2,6 @@
 
 Created by [David Lin](https://www.linkedin.com/in/david-lin-8015b1248/), [Caleb Shim](https://github.com/caleb-bit), and [Gordon Mei](https://github.com/gordonm0253/) as a semester-long project for **Cornell CS 2112 (Honors Object-Oriented Design & Data Structures)**, taught by Prof. Andrew Myers during the [Fall 2024 semester](https://www.cs.cornell.edu/courses/cs2112/2024fa/).
 
-![Critter World — Obsidian Lab Dark Simulation Studio](docs/images/simulation-dark.png)
-
 ## Project Introduction
 
 **Critter World** is an artificial-life ecosystem simulator on a hexagonal grid. The world is populated by **critters**—autonomous organisms whose entire behavior is governed by a program written in a custom rule-based language designed for this project. Every simulation tick, each critter evaluates its program to sense nearby food, rocks, and rivals, update internal memory, and choose an action: move, turn, eat, attack, grow, wait, serve food, bud, or mate.
@@ -11,6 +9,8 @@ Created by [David Lin](https://www.linkedin.com/in/david-lin-8015b1248/), [Caleb
 When a critter reproduces, its Abstract Syntax Tree (AST) is deep-cloned to its offspring and subjected to stochastic structural mutations. Left running over hundreds of ticks, a population seeded from a handful of species diverges into distinct evolutionary niches—purely through mutation and natural selection, without changing the underlying physics of the world.
 
 > **Academic Integrity Notice:** Critter World was completed as a graded project for Cornell CS 2112. To respect Cornell's academic-integrity policy, no Java source code is published in this repository. This document presents the revamped JavaFX interface, architecture, algorithms, and engineering decisions for portfolio purposes only. Code samples below are illustrative excerpts of the critter language itself.
+
+![Critter World - Large World Simulation Example](docs/images/large-world.gif)
 
 ---
 
@@ -25,6 +25,8 @@ The revamped launcher lets you jump straight into four curated ecosystems (**Sav
 ### Dual-Theme 2D & Interactive 3D Simulation Studio
 
 The simulation studio replaces scene-graph hex nodes with a hardware-accelerated JavaFX `Canvas` renderer supporting both **2D** and **interactive 3D topographic** views (drag to orbit 360° and tilt, Shift+drag / right-drag / `WASD` to pan, `Q`/`E` to rotate, scroll to zoom), with elevated rock plateaus, stepped foothills, live population sparklines, species breakdown filtering, energy-ring overlays, and a real-time **Hex & Critter Inspector** showing memory registers, last executed rule, and full pretty-printed AST source. Both **Obsidian Lab (Dark)** and **Warm Parchment (Light)** themes are supported live.
+
+![Critter World — Obsidian Lab Dark Simulation Studio](docs/images/simulation-dark.png)
 
 ![Critter World — Interactive 3D Topographic View in Dark Theme](docs/images/simulation-3d-dark.png)
 
